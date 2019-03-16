@@ -1,0 +1,13 @@
+The idea is hopefully simple enough.  I build up a system that I would like from scratch using what I have researched online regarding modern DevOps, which is not yet much, to create something that encourages best security practices and is as automated and "fool proof" as possible so that anyone can use the system.
+
+It has to live under many load types if it is to be appropriate for everyone, and maybe it will never be, but I'm going to focus on the lower end of things.  It should be cloud deployable and frankly I think that's the best architecture for this vision.  Virtualization systems are cheap and usable on small architectures like ARM.  There are some issues perhaps with using a type 1 hypervisor on the pi...but it seems to have been done with some success by a few people?  At any rate, not a hard requirement.
+
+With the pi and like boards (many others to choose from) a full, DMZ routed and protected (at a great degree of control) at small scales on the cheap, and for most peoples' purposes it very well may be enough.
+
+At a rough level my plan is to use various debug and tutorial run features of products like vault, along with their usual deployments, to create a two part appliance.  A handheld device (a phone perhaps...but that's a huge security hole) used to control the main appliance, provide the initialization routines and images to boot it, and in a totally disconnected state taken over of by tails, offline access to master GPG keys.
+
+I'm definitely going to need eyes and hands.  I highly encourage anyone to join by forking and building it how you would.  We can merge, discovering separation points we turn into components.  Hit architectures with the best hacks you got...ensure we design it how it should be (you should be able to just grab a script from somewhere at some point to boot up the entire thing).  Design automated vulnerability systems to aid users in security assessment.  Create or compile the documentation for best practices, ensure we implement them in the most encouraging of manners.
+
+The spirit of the project is one of "Ultimate Paranoia" or "Fear everything" while also keeping in mind that "Fear is the mind killer...".  Secure, private, erring on a total lack of sharing, splitting of personality, and defend against the most sophisticated of technical and psychological attack.  Security of identity to avoid imposters.  Any number of services can be provided, even in a distributed and unalterable way, to list those identities that just don't belong in our houses, talking to our children.
+
+The world needs this I think.  I hope you can help.
